@@ -1,0 +1,175 @@
+{
+  "stores": [
+    {
+      "id": "S1",
+      "name": "南门店",
+      "stock": 18,
+      "x": 120,
+      "y": 120
+    },
+    {
+      "id": "S2",
+      "name": "东门店",
+      "stock": 12,
+      "x": 360,
+      "y": 70
+    },
+    {
+      "id": "S3",
+      "name": "西门店",
+      "stock": 9,
+      "x": 360,
+      "y": 250
+    },
+    {
+      "id": "S4",
+      "name": "北门店",
+      "stock": 15,
+      "x": 620,
+      "y": 150
+    }
+  ],
+  "carts": [
+    {
+      "id": "C1",
+      "name": "小货车 01",
+      "status": "queued",
+      "fromStoreId": "S1",
+      "toStoreId": "S2",
+      "cargo": 2,
+      "progress": 5,
+      "x": 40,
+      "y": 180,
+      "currentJobId": "job-1"
+    },
+    {
+      "id": "C2",
+      "name": "小货车 02",
+      "status": "idle",
+      "fromStoreId": null,
+      "toStoreId": null,
+      "cargo": 0,
+      "progress": 0,
+      "x": 40,
+      "y": 230,
+      "currentJobId": null
+    },
+    {
+      "id": "C3",
+      "name": "小货车 03",
+      "status": "idle",
+      "fromStoreId": null,
+      "toStoreId": null,
+      "cargo": 0,
+      "progress": 0,
+      "x": 40,
+      "y": 280,
+      "currentJobId": null
+    }
+  ],
+  "jobs": [
+    {
+      "jobId": "job-2",
+      "cartId": null,
+      "cartName": null,
+      "fromStoreId": "S1",
+      "toStoreId": "S2",
+      "fromName": "南门店",
+      "toName": "东门店",
+      "fromX": 120,
+      "fromY": 120,
+      "toX": 360,
+      "toY": 70,
+      "quantity": 1,
+      "status": "waiting",
+      "startedAt": null,
+      "stageEndsAt": null,
+      "lockKey": "S1:S2",
+      "createdAt": "2026-07-08T01:39:09.902Z"
+    },
+    {
+      "jobId": "job-1",
+      "cartId": "C1",
+      "cartName": "小货车 01",
+      "fromStoreId": "S1",
+      "toStoreId": "S2",
+      "fromName": "南门店",
+      "toName": "东门店",
+      "fromX": 120,
+      "fromY": 120,
+      "toX": 360,
+      "toY": 70,
+      "quantity": 2,
+      "status": "queued",
+      "startedAt": 1783474749998,
+      "stageEndsAt": 1783474750898,
+      "lockKey": "S1:S2",
+      "createdAt": "2026-07-08T01:39:09.898Z"
+    }
+  ],
+  "routes": [
+    {
+      "from": "S1",
+      "to": "S2"
+    },
+    {
+      "from": "S1",
+      "to": "S3"
+    },
+    {
+      "from": "S2",
+      "to": "S4"
+    },
+    {
+      "from": "S3",
+      "to": "S4"
+    }
+  ],
+  "activities": [
+    {
+      "id": "LOG-1783474749902-f646",
+      "source": "mutex",
+      "message": "路线 南门店 -> 东门店 已被占用，任务加入等待队列",
+      "createdAt": "2026-07-08T01:39:09.902Z"
+    },
+    {
+      "id": "LOG-1783474749898-6f2e",
+      "source": "system",
+      "message": "小货车 01 接单：南门店 -> 东门店，2 件",
+      "createdAt": "2026-07-08T01:39:09.898Z"
+    },
+    {
+      "id": "LOG-1783474749896-5173",
+      "source": "system",
+      "message": "已加载门店演示数据",
+      "createdAt": "2026-07-08T01:39:09.896Z"
+    }
+  ],
+  "locks": [
+    {
+      "resourceId": "S1:S2",
+      "owner": "job-1",
+      "label": "南门店 -> 东门店",
+      "type": "route",
+      "acquiredAt": "2026-07-08T01:39:09.898Z",
+      "expiresAt": 1783474754898
+    }
+  ],
+  "stats": {
+    "completedTrips": 0,
+    "lockConflicts": 1,
+    "waitingJobs": 1,
+    "activeJobs": 1
+  },
+  "jobCounter": 3,
+  "summary": {
+    "totalStores": 4,
+    "totalStock": 54,
+    "activeJobs": 1,
+    "lockedResources": 1,
+    "completedTrips": 0,
+    "lockConflicts": 1,
+    "waitingJobs": 1,
+    "activeCarts": 1
+  }
+}

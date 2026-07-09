@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Console</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero card">
+      <div>
+        <p class="eyebrow">Client Page</p>
+        <h1>Publish Requests</h1>
+        <p class="subtitle">This page is for sending product requests into the system. Use the server page to watch the queue, locks, and workers process them.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn ghost" href="/server.html">Open Server Page</a>
+      </div>
+    </section>
+
+    <section class="summary-grid" id="summary"></section>
+
+    <section class="workspace client-layout">
+      <article class="card control-card">
+        <div class="panel-head">
+          <h2>Request Publisher</h2>
+          <span class="hint">Choose a product and submit a restock or sell request.</span>
+        </div>
+
+        <form id="actionForm" class="form">
+          <label>
+            Product
+            <select name="productId" required></select>
+          </label>
+          <label>
+            Action
+            <select name="action" required>
+              <option value="restock">Restock</option>
+              <option value="sell">Sell</option>
+            </select>
+          </label>
+          <label>
+            Quantity
+            <input name="quantity" type="number" min="1" value="2" required />
+          </label>
+          <button class="btn primary" type="submit">Send Request</button>
+        </form>
+
+        <div class="panel-block">
+          <h3>Selected Products</h3>
+          <div id="productList" class="stack"></div>
+        </div>
+      </article>
+
+      <article class="card panel">
+        <div class="panel-head">
+          <h2>Client Feedback</h2>
+          <span class="hint">Recent request results and notices</span>
+        </div>
+        <div id="history" class="stack"></div>
+      </article>
+    </section>
+
+    <section id="notice" class="notice"></section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

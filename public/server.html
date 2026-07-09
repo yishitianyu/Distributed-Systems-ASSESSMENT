@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Server Console</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero card">
+      <div>
+        <p class="eyebrow">Server Page</p>
+        <h1>Process Requests</h1>
+        <p class="subtitle">This page shows the live server side of the system: lock ownership, queues, workers, and activity logs. Requests are published from the client page.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn ghost" href="/">Open Client Page</a>
+        <button id="refreshBtn" class="btn ghost">Refresh</button>
+        <button id="resetBtn" class="btn ghost">Reset</button>
+        <button id="demoBtn" class="btn primary">Run Lock Demo</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" id="summary"></section>
+
+    <section class="workspace">
+      <article class="card shelf-card">
+        <div class="panel-head">
+          <h2>Product Shelf</h2>
+          <span class="hint">Red means locked, amber means waiting, green means free.</span>
+        </div>
+        <div id="shelf" class="shelf"></div>
+      </article>
+
+      <article class="card control-card">
+        <div class="panel-head">
+          <h2>Server Overview</h2>
+          <span class="hint">The server handles lock scheduling and request execution.</span>
+        </div>
+
+        <div class="panel-block">
+          <h3>Workers</h3>
+          <div id="workers" class="stack"></div>
+        </div>
+
+        <div class="panel-block">
+          <h3>Processing Tips</h3>
+          <div class="stack">
+            <div class="item">Client requests arrive on the left page and are handled here in FIFO order per product.</div>
+            <div class="item">Open the client page to submit more work while this page monitors the queue and lock state.</div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="card panel">
+        <div class="panel-head">
+          <h2>Lock Status</h2>
+          <span class="hint">See who holds the lock and who is waiting.</span>
+        </div>
+        <div id="mutexBoard" class="stack"></div>
+      </article>
+
+      <article class="card panel">
+        <div class="panel-head">
+          <h2>Waiting Queue</h2>
+          <span class="hint">Requests for the same product line up in FIFO order.</span>
+        </div>
+        <div id="queueBoard" class="stack"></div>
+      </article>
+
+      <article class="card panel">
+        <div class="panel-head">
+          <h2>Activity Log</h2>
+          <span class="hint">Most recent 20 entries</span>
+        </div>
+        <div id="logs" class="stack"></div>
+      </article>
+    </section>
+
+    <section id="notice" class="notice"></section>
+  </main>
+  <script src="/server-app.js"></script>
+</body>
+</html>

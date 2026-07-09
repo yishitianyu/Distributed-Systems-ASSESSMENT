@@ -1,0 +1,13 @@
+{
+  "name": "store-inventory-distributed-system",
+  "version": "1.0.0",
+  "description": "Store inventory client-server system with locking, scheduling, concurrency control, and replication.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node start.js",
+    "start:server": "node server.js",
+    "start:client": "node client-server.js",
+    "check": "node --check server.js && node --check client-server.js && node --check start.js"
+  },
+  "license": "MIT"
+}

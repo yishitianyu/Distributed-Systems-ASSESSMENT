@@ -1,0 +1,880 @@
+{
+  "products": [
+    {
+      "id": "P1",
+      "name": "Classic Tea",
+      "stock": 87,
+      "threshold": 12,
+      "x": 120,
+      "y": 110
+    },
+    {
+      "id": "P2",
+      "name": "Office Pen Pack",
+      "stock": 18,
+      "threshold": 10,
+      "x": 320,
+      "y": 110
+    },
+    {
+      "id": "P3",
+      "name": "Notebook A5",
+      "stock": 0,
+      "threshold": 8,
+      "x": 520,
+      "y": 110
+    },
+    {
+      "id": "P4",
+      "name": "Cable Organizer",
+      "stock": 25,
+      "threshold": 10,
+      "x": 720,
+      "y": 110
+    },
+    {
+      "id": "P5",
+      "name": "Water Bottle",
+      "stock": 11,
+      "threshold": 10,
+      "x": 220,
+      "y": 280
+    },
+    {
+      "id": "P6",
+      "name": "Snack Pack",
+      "stock": 30,
+      "threshold": 15,
+      "x": 520,
+      "y": 280
+    }
+  ],
+  "workers": [
+    {
+      "id": "W1",
+      "name": "Worker 01",
+      "status": "idle",
+      "jobId": null,
+      "productId": null,
+      "progress": 0,
+      "x": 40,
+      "y": 140
+    },
+    {
+      "id": "W2",
+      "name": "Worker 02",
+      "status": "idle",
+      "jobId": null,
+      "productId": null,
+      "progress": 0,
+      "x": 40,
+      "y": 220
+    },
+    {
+      "id": "W3",
+      "name": "Worker 03",
+      "status": "idle",
+      "jobId": null,
+      "productId": null,
+      "progress": 0,
+      "x": 40,
+      "y": 300
+    }
+  ],
+  "jobs": [
+    {
+      "jobId": "JOB-0035",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:27.550Z",
+      "startedAt": "2026-07-09T00:46:31.252Z",
+      "finishedAt": "2026-07-09T00:46:33.272Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0034",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:27.460Z",
+      "startedAt": "2026-07-09T00:46:29.236Z",
+      "finishedAt": "2026-07-09T00:46:31.252Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0033",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:27.336Z",
+      "startedAt": "2026-07-09T00:46:27.336Z",
+      "finishedAt": "2026-07-09T00:46:29.236Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0032",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:15.885Z",
+      "startedAt": "2026-07-09T00:46:19.121Z",
+      "finishedAt": "2026-07-09T00:46:21.143Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0031",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:15.756Z",
+      "startedAt": "2026-07-09T00:46:17.103Z",
+      "finishedAt": "2026-07-09T00:46:19.121Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0030",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:15.549Z",
+      "startedAt": "2026-07-09T00:46:15.549Z",
+      "finishedAt": "2026-07-09T00:46:17.103Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0029",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:06.512Z",
+      "startedAt": "2026-07-09T00:46:09.970Z",
+      "finishedAt": "2026-07-09T00:46:12.020Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0028",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:06.386Z",
+      "startedAt": "2026-07-09T00:46:07.937Z",
+      "finishedAt": "2026-07-09T00:46:09.970Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0027",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:46:06.200Z",
+      "startedAt": "2026-07-09T00:46:06.200Z",
+      "finishedAt": "2026-07-09T00:46:07.937Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0026",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:36.164Z",
+      "startedAt": "2026-07-09T00:44:41.115Z",
+      "finishedAt": "2026-07-09T00:44:43.133Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0025",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:35.902Z",
+      "startedAt": "2026-07-09T00:44:39.089Z",
+      "finishedAt": "2026-07-09T00:44:41.115Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0024",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:35.704Z",
+      "startedAt": "2026-07-09T00:44:37.055Z",
+      "finishedAt": "2026-07-09T00:44:39.088Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0023",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:35.272Z",
+      "startedAt": "2026-07-09T00:44:35.272Z",
+      "finishedAt": "2026-07-09T00:44:37.055Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0022",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:25.402Z",
+      "startedAt": "2026-07-09T00:44:29.925Z",
+      "finishedAt": "2026-07-09T00:44:31.965Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0021",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:25.068Z",
+      "startedAt": "2026-07-09T00:44:27.888Z",
+      "finishedAt": "2026-07-09T00:44:29.925Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0020",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:24.597Z",
+      "startedAt": "2026-07-09T00:44:25.853Z",
+      "finishedAt": "2026-07-09T00:44:27.888Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0019",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:44:24.137Z",
+      "startedAt": "2026-07-09T00:44:24.137Z",
+      "finishedAt": "2026-07-09T00:44:25.852Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0018",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-09T00:43:43.127Z",
+      "startedAt": "2026-07-09T00:43:43.127Z",
+      "finishedAt": "2026-07-09T00:43:44.721Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0017",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-08T05:12:09.426Z",
+      "startedAt": "2026-07-08T05:12:14.278Z",
+      "finishedAt": "2026-07-08T05:12:16.312Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0016",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-08T05:12:09.204Z",
+      "startedAt": "2026-07-08T05:12:12.253Z",
+      "finishedAt": "2026-07-08T05:12:14.278Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0015",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-08T05:12:08.726Z",
+      "startedAt": "2026-07-08T05:12:10.238Z",
+      "finishedAt": "2026-07-08T05:12:12.253Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0014",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-08T05:12:08.005Z",
+      "startedAt": "2026-07-08T05:12:08.232Z",
+      "finishedAt": "2026-07-08T05:12:10.238Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "JOB-0013",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 2,
+      "status": "completed",
+      "createdAt": "2026-07-08T05:12:06.696Z",
+      "startedAt": "2026-07-08T05:12:06.696Z",
+      "finishedAt": "2026-07-08T05:12:08.232Z",
+      "progress": 100,
+      "workerId": "W1",
+      "ticksRemaining": 0
+    },
+    {
+      "jobId": "job-12",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P5",
+      "productName": "Water Bottle",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486791678,
+      "stageEndsAt": 1783486794220,
+      "createdAt": "2026-07-08T04:59:49.234Z",
+      "finishedAt": "2026-07-08T04:59:54.645Z"
+    },
+    {
+      "jobId": "job-11",
+      "workerId": "W2",
+      "workerName": "Worker 02",
+      "productId": "P5",
+      "productName": "Water Bottle",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486789186,
+      "stageEndsAt": 1783486791166,
+      "createdAt": "2026-07-08T04:59:49.086Z",
+      "finishedAt": "2026-07-08T04:59:51.578Z"
+    },
+    {
+      "jobId": "job-10",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486786115,
+      "stageEndsAt": 1783486788629,
+      "createdAt": "2026-07-08T04:59:45.821Z",
+      "finishedAt": "2026-07-08T04:59:49.046Z"
+    },
+    {
+      "jobId": "job-9",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486789146,
+      "stageEndsAt": 1783486791166,
+      "createdAt": "2026-07-08T04:59:45.385Z",
+      "finishedAt": "2026-07-08T04:59:51.578Z"
+    },
+    {
+      "jobId": "job-8",
+      "workerId": "W2",
+      "workerName": "Worker 02",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486791678,
+      "stageEndsAt": 1783486794220,
+      "createdAt": "2026-07-08T04:59:45.234Z",
+      "finishedAt": "2026-07-08T04:59:54.645Z"
+    },
+    {
+      "jobId": "job-7",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486794745,
+      "stageEndsAt": 1783486797260,
+      "createdAt": "2026-07-08T04:59:44.013Z",
+      "finishedAt": "2026-07-08T04:59:57.682Z"
+    },
+    {
+      "jobId": "job-6",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486783506,
+      "stageEndsAt": 1783486785834,
+      "createdAt": "2026-07-08T04:59:43.406Z",
+      "finishedAt": "2026-07-08T04:59:46.015Z"
+    },
+    {
+      "jobId": "job-5",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486774747,
+      "stageEndsAt": 1783486776982,
+      "createdAt": "2026-07-08T04:59:34.647Z",
+      "finishedAt": "2026-07-08T04:59:37.405Z"
+    },
+    {
+      "jobId": "job-4",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486766416,
+      "stageEndsAt": 1783486768865,
+      "createdAt": "2026-07-08T04:59:26.316Z",
+      "finishedAt": "2026-07-08T04:59:29.282Z"
+    },
+    {
+      "jobId": "job-3",
+      "workerId": "W2",
+      "workerName": "Worker 02",
+      "productId": "P3",
+      "productName": "Notebook A5",
+      "action": "restock",
+      "quantity": 1,
+      "status": "done",
+      "startedAt": 1783486708265,
+      "stageEndsAt": 1783486751051,
+      "createdAt": "2026-07-08T04:58:28.165Z",
+      "finishedAt": "2026-07-08T04:59:11.475Z"
+    },
+    {
+      "jobId": "job-2",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "sell",
+      "quantity": 2,
+      "status": "done",
+      "startedAt": 1783486750551,
+      "stageEndsAt": 1783486753103,
+      "createdAt": "2026-07-08T04:58:28.150Z",
+      "finishedAt": "2026-07-08T04:59:13.528Z"
+    },
+    {
+      "jobId": "job-1",
+      "workerId": "W1",
+      "workerName": "Worker 01",
+      "productId": "P1",
+      "productName": "Classic Tea",
+      "action": "restock",
+      "quantity": 3,
+      "status": "done",
+      "startedAt": 1783486708136,
+      "stageEndsAt": 1783486710006,
+      "createdAt": "2026-07-08T04:58:28.036Z",
+      "finishedAt": "2026-07-08T04:59:10.451Z"
+    }
+  ],
+  "activities": [
+    {
+      "source": "system",
+      "message": "State loaded from disk.",
+      "timestamp": "2026-07-09T01:01:51.034Z"
+    },
+    {
+      "source": "system",
+      "message": "State loaded from disk.",
+      "timestamp": "2026-07-09T01:00:26.485Z"
+    },
+    {
+      "source": "system",
+      "message": "State loaded from disk.",
+      "timestamp": "2026-07-09T00:53:33.538Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:33.272Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:31.252Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:31.252Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:29.236Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:29.236Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:27.550Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:27.460Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:46:27.336Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:21.143Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:19.121Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:19.121Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:17.103Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:17.103Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:15.885Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:15.757Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:46:15.549Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:12.020Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:09.970Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:09.970Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:46:07.937Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:46:07.937Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:06.512Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:46:06.386Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:46:06.200Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:43.133Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:41.115Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:41.115Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:39.089Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:39.089Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:37.055Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:37.055Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:36.164Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:35.902Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:35.704Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:44:35.272Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:31.965Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:29.925Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:29.925Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:27.888Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:27.888Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-09T00:44:25.853Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:44:25.852Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:25.402Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:25.068Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-09T00:44:24.597Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:44:24.137Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-09T00:43:44.721Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea is now being restocked.",
+      "timestamp": "2026-07-09T00:43:43.128Z"
+    },
+    {
+      "source": "system",
+      "message": "State loaded from disk.",
+      "timestamp": "2026-07-09T00:41:55.909Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-08T05:12:16.312Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-08T05:12:14.278Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-08T05:12:14.278Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-08T05:12:12.253Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-08T05:12:12.253Z"
+    },
+    {
+      "source": "Worker 01",
+      "message": "Classic Tea moved from waiting to running.",
+      "timestamp": "2026-07-08T05:12:10.238Z"
+    },
+    {
+      "source": "system",
+      "message": "Classic Tea finished restock.",
+      "timestamp": "2026-07-08T05:12:10.238Z"
+    },
+    {
+      "source": "queue",
+      "message": "Classic Tea is locked or all workers are busy. The request joined the waiting queue.",
+      "timestamp": "2026-07-08T05:12:09.426Z"
+    }
+  ],
+  "locks": [],
+  "jobSequence": 35
+}
